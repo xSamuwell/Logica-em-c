@@ -37,19 +37,18 @@ int main(){
 
     ExibirDados(al);
 
-    if(aprovacao==1){
-        printf("Aluno Aprovado!!\n");
-    }
-    else{
-        printf("Aluno não aprovado!\n");
-    }
-
     printf("\nNA MAIN\n");
     printf("Nome: %s\n", al.nome);
     for(int i=0; i<N; i++){
         printf("%dª nota: %.2f\n",i+1, al.nota[i]);
     }
 
+    if(aprovacao==1){
+        printf("Aluno Aprovado!!\n");
+    }
+    else{
+        printf("Aluno não aprovado!\n")
+    }
 
     return 0;
 }
@@ -88,5 +87,12 @@ void ExibirDados(aluno a){
 
     for(int i=0; i<N; i++){
         printf("%dª nota: %.2f\n",i+1, a.nota[i]);
+    }
+
+    if(aprovacao==1){
+        printf("Aluno Aprovado!!\n");
+    }
+    else{
+        printf("Aluno não aprovado!\n")
     }
 }
